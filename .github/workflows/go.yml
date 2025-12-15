@@ -66,12 +66,12 @@ jobs:
       - name: Package personalities directory
         run: tar czf personalities.tar.gz personalities/
       - name: Upload personalities tarball
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v6
         with:
           name: personalities.tar.gz
           path: personalities.tar.gz
       - name: Upload Artifacts
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v6
         with:
           name: binaries
           path: |
